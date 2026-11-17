@@ -85,3 +85,11 @@ Conclusion: Depending on how much noise is contained in each test, the percent d
 - Looking at the average rating given per month, quarter, or year (depending on what is the best option)
 - Prediction: I believe we will see an immediate rise in the average rating a month or two following the release of DJ X.
 1. Creating a scatterplot visualization to understand how mean score rating changes each quarter; some decreases after the DJ X release (why?)
+
+## November 16th, 2026
+- Revisiting the scatter plot
+1. I'm surprised to see that the mean rating after the release of DJ X decreased despite earlier tests examining the mean rating after the release of DJ X with reviews containing the keyword "DJ". My guess is this could be due to the fact that there are unseen factors that could be swaying the mean rating more than the AI DJ function.
+- Final Step: read some newer reviews to get a sense of some other potential factors that could be affecting ratings.
+1. Complaints: premium subscription/money grab, negative experience connecting Spotify to Internet, application bugs
+- ANALYSIS COMPLETE
+- Next Step: Create a report
