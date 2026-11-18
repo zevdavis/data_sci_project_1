@@ -93,3 +93,6 @@ Conclusion: Depending on how much noise is contained in each test, the percent d
 1. Complaints: premium subscription/money grab, negative experience connecting Spotify to Internet, application bugs
 - ANALYSIS COMPLETE
 - Next Step: Create a report
+
+## November 17th, 2026
+- Begin report (starting abstract and introduction)
