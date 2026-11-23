@@ -96,3 +96,9 @@ Conclusion: Depending on how much noise is contained in each test, the percent d
 
 ## November 17th, 2026
 - Begin report (starting abstract and introduction)
+
+## November 18th, 2026
+- Continue report (finish introduction and data preparation, start analysis)
+
+## November 22nd, 2026
+- Continue report (continue analysis)
