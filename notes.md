@@ -102,3 +102,6 @@ Conclusion: Depending on how much noise is contained in each test, the percent d
 
 ## November 22nd, 2026
 - Continue report (continue analysis)
+
+## November 29th, 2026
+- Continue report (statistical distribution)
