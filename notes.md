@@ -105,3 +105,6 @@ Conclusion: Depending on how much noise is contained in each test, the percent d
 
 ## November 29th, 2026
 - Continue report (statistical distribution)
+
+## November 30th, 2026
+- Continue report (NLP; uppercase words)
